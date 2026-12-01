@@ -1,6 +1,6 @@
 cask "utanabi" do
-  version "0.1.20"
-  sha256 "71d0c71bc1c283ff4add5b68bb4b7e3000b87925aa2689548facbd10caecdbcf"
+  version "0.1.21"
+  sha256 "d3f6cd273d1b7b4938508571b2482f0dfc31d582fe073dbd367614c80a9551dc"
 
   url "https://github.com/JasonPKnoll/utanabi/releases/download/v#{version}/Utanabi-#{version}-macos.zip"
   name "Utanabi"
