@@ -1,6 +1,6 @@
 # Homebrew tap for Utanabi
 
-[Utanabi](https://github.com/JasonPKnoll/utanabi) is an app for learning Japanese through song lyrics.
+[Utanabi](https://utanabi.com) is an app for learning Japanese through song lyrics.
 
 ```sh
 brew tap jasonpknoll/utanabi
