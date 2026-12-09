@@ -1,11 +1,11 @@
 cask "utanabi" do
-  version "0.1.90"
-  sha256 "b2fb3349e2833155c819d5ab93b687bf6bb37c2c1cc80b93e965d37909d1bcff"
+  version "0.1.96"
+  sha256 "fa19354e42af5ba0d8e8cd6307bd7a6a0a71c2558abd9ca0b3dd24335dca5972"
 
-  url "https://github.com/JasonPKnoll/utanabi/releases/download/v#{version}/Utanabi-#{version}-macos.zip"
+  url "https://github.com/JasonPKnoll/utanabi-releases/releases/download/v#{version}/Utanabi-#{version}-macos.zip"
   name "Utanabi"
   desc "Learn Japanese through song lyrics"
-  homepage "https://github.com/JasonPKnoll/utanabi"
+  homepage "https://utanabi.com"
 
   # The app updates itself (Settings, then Updates), so brew upgrade leaves it be unless asked with --greedy.
   auto_updates true
