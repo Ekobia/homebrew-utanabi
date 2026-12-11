@@ -1,8 +1,8 @@
 cask "utanabi" do
-  version "0.1.97"
-  sha256 "d1d27af205049b3edb6b760dbab72b5e8d568602c8639eeb9c8e0e24f741d661"
+  version "0.1.100"
+  sha256 "52921e90d0bdf4f99fc2ae1f568e4b3b2eb24808706317bc1dc246e4caf10a22"
 
-  url "https://github.com/JasonPKnoll/utanabi-releases/releases/download/v#{version}/Utanabi-#{version}-macos.zip"
+  url "https://github.com/ekobia/utanabi-releases/releases/download/v#{version}/Utanabi-#{version}-macos.zip"
   name "Utanabi"
   desc "Learn Japanese through song lyrics"
   homepage "https://utanabi.com"
