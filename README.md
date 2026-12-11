@@ -3,9 +3,9 @@
 [Utanabi](https://utanabi.com) is an app for learning Japanese through song lyrics.
 
 ```sh
-brew tap jasonpknoll/utanabi
-brew trust jasonpknoll/utanabi
-brew install --cask jasonpknoll/utanabi/utanabi
+brew tap ekobia/utanabi
+brew trust ekobia/utanabi
+brew install --cask ekobia/utanabi/utanabi
 ```
 
 Homebrew loads a tap's casks only once you trust the tap. Utanabi isn't notarized by Apple yet, so once the
