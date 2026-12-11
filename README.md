@@ -3,12 +3,11 @@
 [Utanabi](https://utanabi.com) is an app for learning Japanese through song lyrics.
 
 ```sh
-brew tap ekobia/utanabi
-brew trust ekobia/utanabi
 brew install --cask ekobia/utanabi/utanabi
 ```
 
-Homebrew loads a tap's casks only once you trust the tap. Utanabi isn't notarized by Apple yet, so once the
+With the cask's full name, `brew install` taps this tap and trusts the Utanabi cask itself, so there's nothing else to
+run. Utanabi isn't notarized by Apple yet, so once the
 download has passed its SHA-256 check, the cask clears macOS's quarantine flag from Utanabi.app, and it opens the
 first time without a trip to Privacy & Security.
 
